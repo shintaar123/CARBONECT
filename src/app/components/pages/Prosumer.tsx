@@ -1,7 +1,9 @@
-import { Zap, TrendingUp, Award, Users } from "lucide-react";
+import { useState } from "react";
+import { Zap, TrendingUp, Award, Users, CheckCircle2 } from "lucide-react";
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from "recharts";
 
 export function Prosumer() {
+  const [registered, setRegistered] = useState(false);
   const productionData = [
     { month: "Jan", produksi: 1250, konsumsi: 980, surplus: 270 },
     { month: "Feb", produksi: 1320, konsumsi: 1020, surplus: 300 },
@@ -229,62 +231,93 @@ export function Prosumer() {
         {/* Registration CTA */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Registration Form */}
-          <div className="bg-white rounded-xl shadow-sm p-8">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">
-              Daftar Sebagai Prosumer
-            </h2>
-            <p className="text-slate-600 mb-6">
-              Bergabunglah dengan ribuan prosumer yang telah berkontribusi dalam transisi energi nasional
-            </p>
-            <form className="space-y-4">
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-2">
-                  Nama Lengkap / Institusi
-                </label>
-                <input
-                  type="text"
-                  placeholder="Masukkan nama"
-                  className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
-                />
+          <div className="bg-white rounded-xl shadow-sm p-8 flex flex-col justify-center min-h-[480px]">
+            {registered ? (
+              <div className="text-center py-8 px-4 flex flex-col items-center">
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                  <CheckCircle2 className="w-10 h-10 text-green-600" />
+                </div>
+                <h2 className="text-2xl font-bold text-slate-900 mb-3">
+                  Pendaftaran Berhasil!
+                </h2>
+                <p className="text-slate-600 mb-8 leading-relaxed max-w-md">
+                  Pendaftaran Anda sebagai Prosumer CARBONECT telah kami terima. Tim teknis kami akan segera menghubungi Anda dalam waktu 3x24 jam untuk survei kelayakan dan instalasi subsidi DTEN.
+                </p>
+                <button
+                  onClick={() => setRegistered(false)}
+                  className="px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition-colors"
+                >
+                  Daftar Ulang / Pengguna Lain
+                </button>
               </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-2">
-                  Jenis Prosumer
-                </label>
-                <select className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
-                  <option>Rumah Tangga</option>
-                  <option>Gedung Komersial</option>
-                  <option>Industri Kecil</option>
-                  <option>Institusi Publik</option>
-                </select>
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-2">
-                  Kapasitas Instalasi (kW)
-                </label>
-                <input
-                  type="number"
-                  placeholder="contoh: 5"
-                  className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-2">
-                  Lokasi
-                </label>
-                <input
-                  type="text"
-                  placeholder="Kota/Provinsi"
-                  className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full px-6 py-3 bg-green-600 hover:bg-green-700 text-white rounded-lg transition-colors"
-              >
-                Daftar Sekarang
-              </button>
-            </form>
+            ) : (
+              <>
+                <h2 className="text-2xl font-bold text-slate-900 mb-6">
+                  Daftar Sebagai Prosumer
+                </h2>
+                <p className="text-slate-600 mb-6">
+                  Bergabunglah dengan ribuan prosumer yang telah berkontribusi dalam transisi energi nasional
+                </p>
+                <form 
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    setRegistered(true);
+                  }}
+                  className="space-y-4"
+                >
+                  <div>
+                    <label className="block text-sm font-medium text-slate-700 mb-2">
+                      Nama Lengkap / Institusi
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      placeholder="Masukkan nama"
+                      className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-slate-700 mb-2">
+                      Jenis Prosumer
+                    </label>
+                    <select className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                      <option>Rumah Tangga</option>
+                      <option>Gedung Komersial</option>
+                      <option>Industri Kecil</option>
+                      <option>Institusi Publik</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-slate-700 mb-2">
+                      Kapasitas Instalasi (kW)
+                    </label>
+                    <input
+                      type="number"
+                      required
+                      placeholder="contoh: 5"
+                      className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-slate-700 mb-2">
+                      Lokasi
+                    </label>
+                    <input
+                      type="text"
+                      required
+                      placeholder="Kota/Provinsi"
+                      className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+                    />
+                  </div>
+                  <button
+                    type="submit"
+                    className="w-full px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-medium rounded-lg transition-colors"
+                  >
+                    Daftar Sekarang
+                  </button>
+                </form>
+              </>
+            )}
           </div>
 
           {/* Info Panel */}
