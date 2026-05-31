@@ -371,11 +371,11 @@ export function Prosumer() {
         </div>
 
         {/* Paradigm Shift Note */}
-        <div className="mt-12 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-2xl p-8 lg:p-12 text-center">
+        <div className="mt-12 bg-gradient-to-r from-green-900 via-green-800 to-green-700 text-white rounded-2xl p-8 lg:p-12 text-center shadow-xl border border-green-800/10">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">
             Pergeseran Paradigma Energi
           </h2>
-          <p className="text-lg text-purple-50 max-w-3xl mx-auto">
+          <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
             CARBONECT menegaskan transformasi masyarakat dari konsumen pasif menjadi prosumer aktif,
             dimana setiap individu dan institusi dapat berkontribusi langsung dalam sistem energi nasional
             yang berkelanjutan.
