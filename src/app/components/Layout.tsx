@@ -25,7 +25,9 @@ export function Layout() {
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
         {/* Soft Ambient Glows - Increased Opacity for Premium Visibility */}
         <div className="absolute top-[5%] left-[-15%] w-[600px] h-[600px] bg-emerald-400/15 rounded-full blur-[110px] mix-blend-multiply"></div>
-        <div className="absolute top-[35%] right-[-15%] w-[700px] h-[700px] bg-blue-400/15 rounded-full blur-[130px] mix-blend-multiply"></div>
+        {/* Soft Ambient Glows - Increased Opacity for Premium Visibility */}
+        <div className="absolute top-[5%] left-[-15%] w-[600px] h-[600px] bg-emerald-400/15 rounded-full blur-[110px] mix-blend-multiply"></div>
+        <div className="absolute top-[35%] right-[-15%] w-[700px] h-[700px] bg-amber-400/10 rounded-full blur-[130px] mix-blend-multiply"></div>
         <div className="absolute bottom-[15%] left-[5%] w-[650px] h-[650px] bg-teal-400/15 rounded-full blur-[110px] mix-blend-multiply"></div>
         
         {/* Modern Visible Mesh Grid Lines */}
@@ -69,7 +71,7 @@ export function Layout() {
                     to={item.path}
                     className={`px-4 py-2 rounded-lg transition-all ${
                       location.pathname === item.path
-                        ? "bg-green-600 text-white"
+                        ? "bg-green-600 text-white font-medium"
                         : "text-slate-700 hover:bg-green-50 hover:text-green-700"
                     }`}
                   >
@@ -89,7 +91,7 @@ export function Layout() {
                 </button>
                 <Link
                   to="/report-hub"
-                  className="hidden sm:flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors"
+                  className="hidden sm:flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors font-medium"
                 >
                   <HelpCircle className="w-4 h-4" />
                   <span>Pusat Bantuan</span>
@@ -150,41 +152,41 @@ export function Layout() {
         </main>
 
         {/* Footer */}
-        <footer className="bg-slate-900 text-white mt-20">
+        <footer className="bg-gradient-to-b from-green-950 to-black text-white mt-20 border-t border-green-900/30">
           <div className="container mx-auto px-4 lg:px-8 py-12">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               <div>
                 <div className="inline-block bg-white/10 backdrop-blur-sm p-2 rounded-xl mb-4">
                   <img src={logoImage} alt="CARBONECT" className="h-8 md:h-10" />
                 </div>
-                <p className="text-slate-400 text-sm">
+                <p className="text-green-200/70 text-sm leading-relaxed">
                   Sistem terpadu untuk transisi energi dan pengelolaan pajak karbon di Indonesia
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-4">Navigasi</h3>
+                <h3 className="font-semibold mb-4 text-green-400">Navigasi</h3>
                 <ul className="space-y-2 text-sm">
-                  <li><Link to="/about" className="text-slate-400 hover:text-green-400">Tentang Kami</Link></li>
-                  <li><Link to="/dashboard" className="text-slate-400 hover:text-green-400">Dashboard</Link></li>
-                  <li><Link to="/policies" className="text-slate-400 hover:text-green-400">Kebijakan</Link></li>
-                  <li><Link to="/programs" className="text-slate-400 hover:text-green-400">Program</Link></li>
+                  <li><Link to="/about" className="text-green-200/60 hover:text-amber-400">Tentang Kami</Link></li>
+                  <li><Link to="/dashboard" className="text-green-200/60 hover:text-amber-400">Dashboard</Link></li>
+                  <li><Link to="/policies" className="text-green-200/60 hover:text-amber-400">Kebijakan</Link></li>
+                  <li><Link to="/programs" className="text-green-200/60 hover:text-amber-400">Program</Link></li>
                 </ul>
               </div>
               <div>
-                <h3 className="font-semibold mb-4">Transparansi</h3>
+                <h3 className="font-semibold mb-4 text-green-400">Transparansi</h3>
                 <ul className="space-y-2 text-sm">
-                  <li><Link to="/transparency" className="text-slate-400 hover:text-green-400">Pengawasan</Link></li>
-                  <li><Link to="/prosumer" className="text-slate-400 hover:text-green-400">Prosumer Energi</Link></li>
-                  <li><Link to="/report-hub" className="text-slate-400 hover:text-green-400">Pelaporan</Link></li>
+                  <li><Link to="/transparency" className="text-green-200/60 hover:text-amber-400">Pengawasan</Link></li>
+                  <li><Link to="/prosumer" className="text-green-200/60 hover:text-amber-400">Prosumer Energi</Link></li>
+                  <li><Link to="/report-hub" className="text-green-200/60 hover:text-amber-400">Pelaporan</Link></li>
                 </ul>
               </div>
               <div>
-                <h3 className="font-semibold mb-4">Kontak</h3>
-                <p className="text-slate-400 text-sm mb-2">BITEN - Badan Integrasi Transisi Energi Nasional</p>
-                <p className="text-slate-400 text-sm">Email: info@carbonect.go.id</p>
+                <h3 className="font-semibold mb-4 text-green-400">Kontak</h3>
+                <p className="text-green-200/70 text-sm mb-2 font-medium">BITEN - Badan Integrasi Transisi Energi Nasional</p>
+                <p className="text-green-200/60 text-sm">Email: info@carbonect.go.id</p>
               </div>
             </div>
-            <div className="border-t border-slate-800 mt-8 pt-8 text-center text-slate-500 text-sm">
+            <div className="border-t border-green-900/40 mt-8 pt-8 text-center text-green-300/40 text-sm">
               <p>&copy; 2026 CARBONECT. All rights reserved.</p>
             </div>
           </div>

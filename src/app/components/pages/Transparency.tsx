@@ -349,11 +349,11 @@ export function Transparency() {
         </div>
 
         {/* Good Governance Note */}
-        <div className="mt-12 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-2xl p-8 lg:p-12 text-center">
+        <div className="mt-12 bg-gradient-to-r from-green-900 to-green-700 text-white rounded-2xl p-8 lg:p-12 text-center shadow-xl border border-green-800/10">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">
             Komitmen Good Governance
           </h2>
-          <p className="text-lg text-blue-50 max-w-3xl mx-auto">
+          <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
             Sistem CARBONECT tidak hanya terintegrasi, tetapi juga terbuka, akuntabel, dan melibatkan
             publik sebagai pengawas aktif untuk memastikan integritas pelaksanaan program transisi energi.
           </p>

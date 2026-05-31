@@ -40,10 +40,10 @@ export function About() {
           <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
             Diagram Integrasi CARBONECT
           </h2>
-          <div className="bg-gradient-to-br from-green-50 to-blue-50 rounded-2xl p-8 lg:p-12">
+          <div className="bg-gradient-to-br from-green-50/60 via-slate-50/40 to-amber-50/20 border border-green-100 rounded-2xl p-8 lg:p-12">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
               {/* Pilar Fiskal */}
-              <div className="bg-white rounded-xl p-6 shadow-md">
+              <div className="bg-white rounded-xl p-6 shadow-md border border-slate-50">
                 <div className="flex items-center gap-3 mb-4">
                   <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
                     <Zap className="w-6 h-6 text-green-600" />
@@ -59,10 +59,10 @@ export function About() {
               </div>
 
               {/* Pilar Regulasi */}
-              <div className="bg-white rounded-xl p-6 shadow-md">
+              <div className="bg-white rounded-xl p-6 shadow-md border border-slate-50">
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                    <Shield className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center">
+                    <Shield className="w-6 h-6 text-amber-600" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900">Pilar Regulasi</h3>
                 </div>
@@ -136,8 +136,8 @@ export function About() {
               </div>
 
               <div className="text-center">
-                <div className="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-3 border border-blue-100">
-                  <Zap className="w-7 h-7 text-blue-500" />
+                <div className="w-16 h-16 bg-amber-50 rounded-full flex items-center justify-center mx-auto mb-3 border border-amber-100">
+                  <Zap className="w-7 h-7 text-amber-500" />
                 </div>
                 <h4 className="font-semibold text-slate-900 mb-2">4. Program Energi</h4>
                 <p className="text-sm text-slate-600">Investasi energi terbarukan</p>
@@ -154,7 +154,7 @@ export function About() {
 
         {/* Novelty Section */}
         <div className="max-w-5xl mx-auto">
-          <div className="bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-2xl p-8 lg:p-12 shadow-xl">
+          <div className="bg-gradient-to-r from-green-900 to-green-700 text-white rounded-2xl p-8 lg:p-12 shadow-xl">
             <h2 className="text-3xl font-bold mb-8 text-center">Keunggulan CARBONECT</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/10">

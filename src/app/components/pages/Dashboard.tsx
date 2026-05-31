@@ -36,28 +36,28 @@ export function Dashboard() {
       value: "Rp 2.5 Triliun",
       change: "+12%",
       icon: <DollarSign className="w-6 h-6" />,
-      color: "bg-green-500"
+      color: "bg-green-900"
     },
     {
       label: "Proyek Aktif",
       value: "347",
       change: "+23",
       icon: <Briefcase className="w-6 h-6" />,
-      color: "bg-blue-500"
+      color: "bg-green-600"
     },
     {
       label: "Penurunan Emisi",
       value: "-18.5%",
       change: "Target: -20%",
       icon: <TrendingDown className="w-6 h-6" />,
-      color: "bg-purple-500"
+      color: "bg-green-700"
     },
     {
       label: "Prosumer Terdaftar",
       value: "45,234",
       change: "+1,234",
       icon: <Users className="w-6 h-6" />,
-      color: "bg-orange-500"
+      color: "bg-amber-500"
     },
   ];
 

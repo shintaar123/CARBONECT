@@ -139,16 +139,16 @@ export function Programs() {
 
         {/* Summary Stats */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-          <div className="bg-white rounded-xl shadow-sm p-6">
+          <div className="bg-white rounded-xl shadow-sm p-6 border border-slate-50">
             <div className="text-3xl font-bold text-green-600 mb-2">347</div>
             <div className="text-slate-600">Total Proyek Aktif</div>
           </div>
-          <div className="bg-white rounded-xl shadow-sm p-6">
-            <div className="text-3xl font-bold text-blue-600 mb-2">Rp 27.8T</div>
+          <div className="bg-white rounded-xl shadow-sm p-6 border border-slate-50">
+            <div className="text-3xl font-bold text-amber-600 mb-2">Rp 27.8T</div>
             <div className="text-slate-600">Total Anggaran</div>
           </div>
-          <div className="bg-white rounded-xl shadow-sm p-6">
-            <div className="text-3xl font-bold text-purple-600 mb-2">41%</div>
+          <div className="bg-white rounded-xl shadow-sm p-6 border border-slate-50">
+            <div className="text-3xl font-bold text-green-700 mb-2">41%</div>
             <div className="text-slate-600">Rata-rata Progress</div>
           </div>
         </div>
@@ -172,7 +172,7 @@ export function Programs() {
                         program.status === 'Berjalan'
                           ? 'bg-green-100 text-green-700'
                           : program.status === 'Tahap 1'
-                          ? 'bg-blue-100 text-blue-700'
+                          ? 'bg-amber-100 text-amber-700'
                           : 'bg-orange-100 text-orange-700'
                       }`}>
                         {program.status}
@@ -260,7 +260,7 @@ export function Programs() {
                   </div>
                   <div>
                     <div className="text-xs text-slate-600 mb-1">Penerima Manfaat</div>
-                    <div className="font-semibold text-blue-700">
+                    <div className="font-semibold text-amber-700">
                       {program.metrics.beneficiaries}
                     </div>
                   </div>
@@ -271,11 +271,11 @@ export function Programs() {
         </div>
 
         {/* Implementation Note */}
-        <div className="mt-12 bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-2xl p-8 lg:p-12 text-center">
+        <div className="mt-12 bg-gradient-to-r from-green-900 to-green-700 text-white rounded-2xl p-8 lg:p-12 text-center shadow-xl border border-green-800/10">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">
             Implementasi Berbasis Hasil
           </h2>
-          <p className="text-lg text-green-50 max-w-3xl mx-auto">
+          <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
             CARBONECT tidak berhenti pada tataran konsep, tetapi memiliki implementasi konkret
             yang dapat diukur, dievaluasi, dan dipertanggungjawabkan kepada publik secara transparan.
           </p>

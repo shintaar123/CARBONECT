@@ -42,7 +42,7 @@ export function Policies() {
     {
       category: "Kebijakan Energi",
       icon: "energi",
-      color: "bg-blue-100 text-blue-700",
+      color: "bg-amber-100 text-amber-700",
       items: [
         {
           title: "Target Bauran Energi Terbarukan",
@@ -218,7 +218,7 @@ export function Policies() {
                       <span className={`px-3 py-1 rounded-full text-xs font-medium ${
                         policy.status === 'Berlaku' || policy.status === 'Aktif'
                           ? 'bg-green-100 text-green-700'
-                          : 'bg-blue-100 text-blue-700'
+                          : 'bg-amber-100 text-amber-700'
                       }`}>
                         {policy.status}
                       </span>
@@ -248,11 +248,11 @@ export function Policies() {
         </div>
 
         {/* Integration Note */}
-        <div className="mt-16 bg-gradient-to-r from-green-600 to-blue-600 text-white rounded-2xl p-8 lg:p-12 text-center">
+        <div className="mt-16 bg-gradient-to-r from-green-900 to-green-700 text-white rounded-2xl p-8 lg:p-12 text-center shadow-xl border border-green-800/10">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">
             Integrasi Hukum dan Kebijakan
           </h2>
-          <p className="text-lg text-green-50 max-w-3xl mx-auto">
+          <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
             Semua instrumen fiskal, energi, dan transportasi tidak lagi berjalan sendiri-sendiri,
             tetapi saling terhubung dalam satu sistem yang kohesif dan saling memperkuat untuk
             mencapai target transisi energi nasional.

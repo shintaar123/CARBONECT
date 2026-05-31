@@ -195,24 +195,24 @@ export function ReportHub() {
             </div>
           </div>
 
-          <div className="bg-gradient-to-br from-blue-600 to-blue-700 text-white rounded-xl p-8">
+          <div className="bg-gradient-to-br from-green-900 to-green-800 text-white rounded-xl p-8 border border-green-700/30 shadow-lg">
             <h3 className="text-2xl font-bold mb-4">Jam Operasional</h3>
             <div className="space-y-3">
               <div className="flex justify-between">
-                <span className="text-blue-100">Senin - Jumat</span>
+                <span className="text-green-200">Senin - Jumat</span>
                 <span className="font-medium">08:00 - 17:00 WIB</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-blue-100">Sabtu</span>
+                <span className="text-green-200">Sabtu</span>
                 <span className="font-medium">09:00 - 14:00 WIB</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-blue-100">Minggu & Libur</span>
+                <span className="text-green-200">Minggu & Libur</span>
                 <span className="font-medium">Hotline Only</span>
               </div>
             </div>
-            <div className="mt-6 pt-6 border-t border-blue-500">
-              <p className="text-sm text-blue-100">
+            <div className="mt-6 pt-6 border-t border-green-700">
+              <p className="text-sm text-green-200">
                 Untuk urusan mendesak, layanan hotline tersedia 24/7
               </p>
             </div>
@@ -220,11 +220,11 @@ export function ReportHub() {
         </div>
 
         {/* Collaboration Note */}
-        <div className="mt-12 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-2xl p-8 lg:p-12 text-center">
+        <div className="mt-12 bg-gradient-to-r from-green-900 via-green-800 to-green-700 text-white rounded-2xl p-8 lg:p-12 text-center shadow-xl border border-green-800/10">
           <h2 className="text-2xl lg:text-3xl font-bold mb-4">
             Kolaborasi Multi-Aktor
           </h2>
-          <p className="text-lg text-purple-50 max-w-3xl mx-auto">
+          <p className="text-lg text-green-50 max-w-3xl mx-auto leading-relaxed">
             Transisi energi adalah proses kolaboratif yang melibatkan pemerintah, swasta, akademisi,
             dan masyarakat. Suara Anda penting untuk mewujudkan Indonesia yang lebih berkelanjutan.
           </p>

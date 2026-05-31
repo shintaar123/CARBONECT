@@ -38,12 +38,12 @@ export function Prosumer() {
       description: "Jual kelebihan produksi ke grid nasional dengan sistem net metering"
     },
     {
-      icon: <Award className="w-8 h-8 text-blue-600" />,
+      icon: <Award className="w-8 h-8 text-amber-600" />,
       title: "Insentif & Subsidi",
       description: "Subsidi instalasi hingga 50% dan pembebasan pajak 3 tahun"
     },
     {
-      icon: <Users className="w-8 h-8 text-purple-600" />,
+      icon: <Users className="w-8 h-8 text-green-700" />,
       title: "Kontribusi Lingkungan",
       description: "Menjadi bagian dari solusi transisi energi berkelanjutan"
     }
@@ -64,16 +64,16 @@ export function Prosumer() {
 
         {/* Stats */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
-          <div className="bg-white rounded-xl shadow-sm p-6 text-center">
+          <div className="bg-white rounded-xl shadow-sm p-6 text-center border border-slate-50">
             <div className="text-3xl font-bold text-green-600 mb-2">45,234</div>
             <div className="text-slate-600">Prosumer Terdaftar</div>
           </div>
-          <div className="bg-white rounded-xl shadow-sm p-6 text-center">
-            <div className="text-3xl font-bold text-blue-600 mb-2">1,950</div>
+          <div className="bg-white rounded-xl shadow-sm p-6 text-center border border-slate-50">
+            <div className="text-3xl font-bold text-amber-600 mb-2">1,950</div>
             <div className="text-slate-600">MWh Diproduksi (Juni)</div>
           </div>
-          <div className="bg-white rounded-xl shadow-sm p-6 text-center">
-            <div className="text-3xl font-bold text-purple-600 mb-2">750</div>
+          <div className="bg-white rounded-xl shadow-sm p-6 text-center border border-slate-50">
+            <div className="text-3xl font-bold text-green-700 mb-2">750</div>
             <div className="text-slate-600">MWh Surplus ke Grid</div>
           </div>
           <div className="bg-white rounded-xl shadow-sm p-6 text-center">
@@ -181,7 +181,7 @@ export function Prosumer() {
           <div className="bg-white rounded-xl shadow-sm overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-gradient-to-r from-green-600 to-blue-600 text-white">
+                <thead className="bg-gradient-to-r from-green-900 to-green-700 text-white">
                   <tr>
                     <th className="px-6 py-4 text-left">Peringkat</th>
                     <th className="px-6 py-4 text-left">Nama</th>
@@ -289,10 +289,10 @@ export function Prosumer() {
 
           {/* Info Panel */}
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-green-600 to-blue-600 text-white rounded-xl p-8">
+            <div className="bg-gradient-to-br from-green-900 to-green-800 text-white rounded-xl p-8 border border-green-700/30 shadow-lg">
               <h3 className="text-2xl font-bold mb-4">Subsidi Instalasi</h3>
               <div className="text-4xl font-bold mb-2">Hingga 50%</div>
-              <p className="text-green-100 mb-4">
+              <p className="text-green-100 mb-4 leading-relaxed">
                 Dapatkan subsidi instalasi panel surya untuk rumah atau gedung Anda
               </p>
               <ul className="space-y-2 text-sm">
